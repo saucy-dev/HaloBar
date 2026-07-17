@@ -1,0 +1,25 @@
+# Environments
+.env
+.venv
+venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Configuration
+config.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
